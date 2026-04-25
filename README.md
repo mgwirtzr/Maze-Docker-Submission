@@ -219,3 +219,9 @@ All team members contributed to **bug hunting and fixes** across the codebase.
     ├── rfc_merged.md        # Design RFC
     └── BRANCH_CHANGELOG.md  # AI-readable branch changelog
 ```
+# Trivia Maze - Docker Submission
+
+## How to build the image
+From the root of the repository, run:
+```bash
+docker build -t maze .
